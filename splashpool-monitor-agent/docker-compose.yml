@@ -1,0 +1,44 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      # The settings page (paste the agent token, see whether it reports). Behind the Umbrel login.
+      APP_HOST: splashpool-monitor-agent_ui_1
+      APP_PORT: 8080
+
+  ui:
+    image: ghcr.io/bryceeshelman-beep/splash-monitor-agent:1.4.0@sha256:e2356cab4455e3819f8e80882a7f4bc3dcf2dce61927a53fb0ba8efb0c697ae2
+    user: "1000:1000"
+    restart: on-failure
+    entrypoint: ["node", "agent/ui.mjs"]
+    environment:
+      UI_PORT: 8080
+      AGENT_STATE_DIR: /data
+      AGENT_TOKEN_FILE: /data/token
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+  agent:
+    image: ghcr.io/bryceeshelman-beep/splash-monitor-agent:1.4.0@sha256:e2356cab4455e3819f8e80882a7f4bc3dcf2dce61927a53fb0ba8efb0c697ae2
+    user: "1000:1000"
+    restart: on-failure
+    # Host networking: the agent finds miners by scanning the home network (LAN discovery), which a
+    # container on Docker's own network can't see. It opens no ports; it only connects out to Monitor
+    # and reads miners (HTTP GET of fixed paths, read-only CGMiner API commands on port 4028).
+    network_mode: host
+    environment:
+      AGENT_STATE_DIR: /data
+      AGENT_TOKEN_FILE: /data/token
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

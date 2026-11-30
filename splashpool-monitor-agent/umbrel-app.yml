@@ -1,0 +1,45 @@
+manifestVersion: 1
+id: splashpool-monitor-agent
+storage:
+  dataRoot: data
+category: bitcoin
+name: Splash Monitor Agent
+version: "1.4.0"
+tagline: Watch your home miners from your phone
+icon: https://raw.githubusercontent.com/bryceeshelman-beep/splashpool-umbrel-store/main/splashpool-monitor-agent/icon.svg
+description: >-
+  After installing, open the app and paste an agent token from your free Splash Monitor account
+  (monitor.splashpool.us, Setup page). The agent starts reporting within a minute.
+
+
+  Splash Monitor shows all your home miners on one dashboard: hashrate, temperatures, fans, pool and
+  worker, with alerts when a miner goes offline, runs too hot or falls back to a backup pool. It
+  reads Bitaxe and other AxeOS miners, Hammer and Goldshell miners, whichever pool they mine on. It
+  also tries the CGMiner API (port 4028) used by Antminer, Whatsminer, Avalon and others; the
+  supported-miners list at splashpool.us/monitor shows which models have been tested on real miners.
+
+
+  This app is the local agent. It finds the miners on your home network, reads them once a minute
+  and sends the readings to your Monitor account. It is read-only: it never logs in to a miner,
+  never asks for miner passwords and never changes a setting.
+
+
+  It uses host networking because it has to scan your home network to find miners. It opens no
+  ports; it only connects out to monitor.splashpool.us.
+releaseNotes: ""
+
+developer: Splash Pool
+website: https://splashpool.us/monitor
+dependencies: []
+repo: https://github.com/bryceeshelman-beep/splash-monitor-agent
+support: https://github.com/bryceeshelman-beep/splash-monitor-agent/issues
+
+port: 3361
+gallery: []
+path: ""
+
+defaultUsername: ""
+defaultPassword: ""
+
+submitter: Splash Pool
+submission: ""
