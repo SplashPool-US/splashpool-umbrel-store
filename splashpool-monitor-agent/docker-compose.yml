@@ -8,7 +8,7 @@ services:
       APP_PORT: 8080
 
   ui:
-    image: ghcr.io/bryceeshelman-beep/splash-monitor-agent:1.4.0@sha256:e2356cab4455e3819f8e80882a7f4bc3dcf2dce61927a53fb0ba8efb0c697ae2
+    image: ghcr.io/bryceeshelman-beep/splash-monitor-agent:1.4.1@sha256:d51cadbc3d94bac568eb125b8b4a7a2793c937dc9faa3baed0809a08196b2a09
     user: "1000:1000"
     restart: on-failure
     entrypoint: ["node", "agent/ui.mjs"]
@@ -25,7 +25,7 @@ services:
       - no-new-privileges:true
 
   agent:
-    image: ghcr.io/bryceeshelman-beep/splash-monitor-agent:1.4.0@sha256:e2356cab4455e3819f8e80882a7f4bc3dcf2dce61927a53fb0ba8efb0c697ae2
+    image: ghcr.io/bryceeshelman-beep/splash-monitor-agent:1.4.1@sha256:d51cadbc3d94bac568eb125b8b4a7a2793c937dc9faa3baed0809a08196b2a09
     user: "1000:1000"
     restart: on-failure
     # Host networking: the agent finds miners by scanning the home network (LAN discovery), which a
