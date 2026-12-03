@@ -1,7 +1,7 @@
 # Splash Pool Umbrel app store
 
 Community app store for [Umbrel](https://umbrel.com) with **Splash Monitor Agent**: the local agent for
-[Splash Monitor](https://monitor.splashpool.us), a free dashboard and alerts for your home Bitcoin miners.
+[Splash Monitor](https://monitor.splashpool.us), a dashboard and alerts for your home Bitcoin miners.
 
 ## Add it to your Umbrel
 
