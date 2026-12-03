@@ -9,7 +9,8 @@ tagline: Watch your home miners from your phone
 icon: https://raw.githubusercontent.com/SplashPool-US/splashpool-umbrel-store/main/splashpool-monitor-agent/icon.svg
 description: >-
   After installing, open the app and paste an agent token from your free Splash Monitor account
-  (monitor.splashpool.us, Setup page). The agent starts reporting within a minute.
+  (monitor.splashpool.us, Setup page; new accounts open in batches through a waitlist there).
+  The agent starts reporting within a minute.
 
 
   Splash Monitor shows all your home miners on one dashboard: hashrate, temperatures, fans, pool and
