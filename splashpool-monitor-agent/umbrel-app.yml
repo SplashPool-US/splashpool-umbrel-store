@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: bitcoin
 name: Splash Monitor Agent
-version: "1.9.1"
+version: "1.9.2"
 tagline: Watch your home miners from your phone
 icon: https://raw.githubusercontent.com/SplashPool-US/splashpool-umbrel-store/main/splashpool-monitor-agent/icon.svg
 description: >-
@@ -28,8 +28,8 @@ description: >-
   It uses host networking because it has to scan your home network to find miners. It opens no
   ports; it only connects out to monitor.splashpool.us.
 releaseNotes: >-
-  Stops false "wrong port" alerts on the Goldshell KD5, and tells us more about devices the agent
-  finds but can't read yet, so we can add support for them sooner.
+  One miner reporting a nonsense error rate no longer stops Monitor from hearing about all of your
+  miners.
 
 developer: Splash Pool
 website: https://splashpool.us/monitor
