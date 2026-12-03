@@ -25,7 +25,7 @@ version it ships. Format based on [Keep a Changelog](https://keepachangelog.com/
 ### Added
 - Store with the Splash Monitor Agent app (1.4.0), image pinned by digest.
 
-[Unreleased]: https://github.com/bryceeshelman-beep/splashpool-umbrel-store/compare/v1.9.0...HEAD
-[1.9.0]: https://github.com/bryceeshelman-beep/splashpool-umbrel-store/compare/v1.4.1...v1.9.0
-[1.4.1]: https://github.com/bryceeshelman-beep/splashpool-umbrel-store/compare/v1.4.0...v1.4.1
-[1.4.0]: https://github.com/bryceeshelman-beep/splashpool-umbrel-store/releases/tag/v1.4.0
+[Unreleased]: https://github.com/SplashPool-US/splashpool-umbrel-store/compare/v1.9.0...HEAD
+[1.9.0]: https://github.com/SplashPool-US/splashpool-umbrel-store/compare/v1.4.1...v1.9.0
+[1.4.1]: https://github.com/SplashPool-US/splashpool-umbrel-store/compare/v1.4.0...v1.4.1
+[1.4.0]: https://github.com/SplashPool-US/splashpool-umbrel-store/releases/tag/v1.4.0

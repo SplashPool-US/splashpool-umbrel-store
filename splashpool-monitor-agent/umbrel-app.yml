@@ -6,7 +6,7 @@ category: bitcoin
 name: Splash Monitor Agent
 version: "1.9.0"
 tagline: Watch your home miners from your phone
-icon: https://raw.githubusercontent.com/bryceeshelman-beep/splashpool-umbrel-store/main/splashpool-monitor-agent/icon.svg
+icon: https://raw.githubusercontent.com/SplashPool-US/splashpool-umbrel-store/main/splashpool-monitor-agent/icon.svg
 description: >-
   After installing, open the app and paste an agent token from your free Splash Monitor account
   (monitor.splashpool.us, Setup page). The agent starts reporting within a minute.
@@ -33,8 +33,8 @@ releaseNotes: >-
 developer: Splash Pool
 website: https://splashpool.us/monitor
 dependencies: []
-repo: https://github.com/bryceeshelman-beep/splash-monitor-agent
-support: https://github.com/bryceeshelman-beep/splash-monitor-agent/issues
+repo: https://github.com/SplashPool-US/splash-monitor-agent
+support: https://github.com/SplashPool-US/splash-monitor-agent/issues
 
 port: 3361
 gallery: []
