@@ -9,7 +9,7 @@ tagline: Watch your home miners from your phone
 icon: https://raw.githubusercontent.com/SplashPool-US/splashpool-umbrel-store/main/splashpool-monitor-agent/icon.svg
 description: >-
   After installing, open the app and paste an agent token from your Splash Monitor account
-  (monitor.splashpool.us, Setup page; new accounts open in batches through a waitlist there).
+  (monitor.splashpool.us, Setup page; open beta, limited to the first 100 accounts).
   The agent starts reporting within a minute.
 
 
