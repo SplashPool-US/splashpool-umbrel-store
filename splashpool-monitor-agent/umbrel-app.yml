@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: bitcoin
 name: Splash Monitor Agent
-version: "1.11.1"
+version: "1.11.2"
 tagline: Watch your home miners from your phone
 icon: https://raw.githubusercontent.com/SplashPool-US/splashpool-umbrel-store/main/splashpool-monitor-agent/icon.svg
 description: >-
@@ -28,8 +28,7 @@ description: >-
   It uses host networking because it has to scan your home network to find miners. It opens no
   ports; it only connects out to monitor.splashpool.us.
 releaseNotes: >-
-  The agent app's page now shows that it's working while it looks for your miners, and makes the next
-  step obvious once it's connected.
+  Fixes the agent app's page staying on "Nothing has reported yet" after the agent had connected.
 
 developer: Splash Pool
 website: https://splashpool.us/monitor
