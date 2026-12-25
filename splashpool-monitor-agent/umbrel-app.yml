@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: bitcoin
 name: Splash Monitor Agent
-version: "1.14.2"
+version: "1.14.3"
 tagline: Watch your home miners from your phone
 icon: https://raw.githubusercontent.com/SplashPool-US/splashpool-umbrel-store/main/splashpool-monitor-agent/icon.svg
 description: >-
@@ -21,16 +21,17 @@ description: >-
 
 
   This app is the local agent. It finds the miners on your home network, reads them once a minute
-  and sends the readings to your Monitor account. It is read-only: it never changes a setting
-  on a miner, and logs in to one only with a password you give it on the dashboard.
+  and sends the readings to your Monitor account. It is read-only: it never logs in
+  to a miner and never changes a setting on one.
 
 
   It uses host networking because it has to scan your home network to find miners. It opens no
   ports; it only connects out to monitor.splashpool.us.
 releaseNotes: >-
-  Reads an Antminer L11 as a Scrypt miner instead of a Bitcoin miner. Antminers for other coins (KS,
-  KA, Z, E, D and more) are no longer taken for Bitcoin miners either. Nothing else changed since
-  1.14.0.
+  Security fix: the agent no longer keeps or sends miner passwords. In 1.14.0 and 1.14.2, a saved
+  miner password could reach another device on your network after the miner changed its address. If
+  you entered a miner's password on the dashboard, update the agent, then change that password on the
+  miner.
 
 developer: Splash Pool
 website: https://splashpool.us/monitor
