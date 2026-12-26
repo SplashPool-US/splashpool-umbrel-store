@@ -4,12 +4,12 @@ storage:
   dataRoot: data
 category: bitcoin
 name: Splash Monitor Agent
-version: "1.14.3"
+version: "1.16.0"
 tagline: Watch your home miners from your phone
 icon: https://raw.githubusercontent.com/SplashPool-US/splashpool-umbrel-store/main/splashpool-monitor-agent/icon.svg
 description: >-
   After installing, open the app and paste an agent token from your Splash Monitor account
-  (monitor.splashpool.us, Setup page; open beta, limited to the first 100 accounts).
+  (monitor.splashpool.us, Setup page).
   The agent starts reporting within a minute.
 
 
@@ -21,17 +21,18 @@ description: >-
 
 
   This app is the local agent. It finds the miners on your home network, reads them once a minute
-  and sends the readings to your Monitor account. It is read-only: it never logs in
-  to a miner and never changes a setting on one.
+  and sends the readings to your Monitor account. It is read-only unless you
+  turn on Miner control on its settings page (off by default), which lets you change how a LuxOS
+  miner splits its hashrate between its pools from your dashboard. It never logs in to a miner.
 
 
   It uses host networking because it has to scan your home network to find miners. It opens no
   ports; it only connects out to monitor.splashpool.us.
 releaseNotes: >-
-  Security fix: the agent no longer keeps or sends miner passwords. In 1.14.0 and 1.14.2, a saved
-  miner password could reach another device on your network after the miner changed its address. If
-  you entered a miner's password on the dashboard, update the agent, then change that password on the
-  miner.
+  On Umbrel, the settings page now asks for a password, which Umbrel shows when you open the app.
+  Also: checks the node behind your own pool app, follows LuxOS miners that split their work, and
+  lists the nodes and pool apps on its own machine. Miner control, off by default, changes a LuxOS
+  miner's split from your dashboard.
 
 developer: Splash Pool
 website: https://splashpool.us/monitor
@@ -43,8 +44,9 @@ port: 3361
 gallery: []
 path: ""
 
-defaultUsername: ""
+defaultUsername: "umbrel"
 defaultPassword: ""
+deterministicPassword: true
 
 submitter: Splash Pool
 submission: ""

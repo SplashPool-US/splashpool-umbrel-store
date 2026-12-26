@@ -8,12 +8,16 @@ services:
       APP_PORT: 8080
 
   ui:
-    image: ghcr.io/splashpool-us/splash-monitor-agent:1.14.3@sha256:0da1d8eac2f11019c0558cfff0685d75cb1a65ad700bb047d4673c4b24101096
+    image: ghcr.io/splashpool-us/splash-monitor-agent:1.16.0@sha256:58fd1c642f62acbabc946cdc9dc2ee5bebe9b66e7dc92f8303a34652310254b9
     user: "1000:1000"
     restart: on-failure
     entrypoint: ["node", "agent/ui.mjs"]
     environment:
       UI_PORT: 8080
+      # Only Umbrel's app gateway (behind the Umbrel login) may open the page, not other apps on this network.
+      UI_GATEWAY: splashpool-monitor-agent_app_proxy_1
+      # An app on the host's own network looks like the gateway, so the page also asks for the password Umbrel shows for this app.
+      UI_PASSWORD: ${APP_PASSWORD}
       AGENT_STATE_DIR: /data
       AGENT_TOKEN_FILE: /data/token
     volumes:
@@ -25,12 +29,13 @@ services:
       - no-new-privileges:true
 
   agent:
-    image: ghcr.io/splashpool-us/splash-monitor-agent:1.14.3@sha256:0da1d8eac2f11019c0558cfff0685d75cb1a65ad700bb047d4673c4b24101096
+    image: ghcr.io/splashpool-us/splash-monitor-agent:1.16.0@sha256:58fd1c642f62acbabc946cdc9dc2ee5bebe9b66e7dc92f8303a34652310254b9
     user: "1000:1000"
     restart: on-failure
     # Host networking: the agent finds miners by scanning the home network (LAN discovery), which a
     # container on Docker's own network can't see. It opens no ports; it only connects out to Monitor
-    # and reads miners (HTTP GET of fixed paths, read-only CGMiner API commands on port 4028).
+    # and reads miners (HTTP GET of fixed paths, read-only CGMiner API commands on port 4028). Only with "Miner control"
+    # turned on (off by default) can it change one thing: a LuxOS miner's hashrate split.
     network_mode: host
     environment:
       AGENT_STATE_DIR: /data
