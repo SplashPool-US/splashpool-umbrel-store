@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: bitcoin
 name: Splash Monitor Agent
-version: "1.16.0"
+version: "1.17.0"
 tagline: Watch your home miners from your phone
 icon: https://raw.githubusercontent.com/SplashPool-US/splashpool-umbrel-store/main/splashpool-monitor-agent/icon.svg
 description: >-
@@ -29,10 +29,9 @@ description: >-
   It uses host networking because it has to scan your home network to find miners. It opens no
   ports; it only connects out to monitor.splashpool.us.
 releaseNotes: >-
-  On Umbrel, the settings page now asks for a password, which Umbrel shows when you open the app.
-  Also: checks the node behind your own pool app, follows LuxOS miners that split their work, and
-  lists the nodes and pool apps on its own machine. Miner control, off by default, changes a LuxOS
-  miner's split from your dashboard.
+  On StartOS, Public Pool installed on the same server can now show up under Nodes & Pools: the
+  StartOS package tells the agent where it answers. It takes effect with the next StartOS package
+  update. Nothing changes on Umbrel, Raspberry Pi, Docker, Linux or Windows.
 
 developer: Splash Pool
 website: https://splashpool.us/monitor
