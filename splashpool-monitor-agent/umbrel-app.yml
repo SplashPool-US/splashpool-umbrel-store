@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: bitcoin
 name: Splash Monitor Agent
-version: "1.17.0"
+version: "1.17.1"
 tagline: Watch your home miners from your phone
 icon: https://raw.githubusercontent.com/SplashPool-US/splashpool-umbrel-store/main/splashpool-monitor-agent/icon.svg
 description: >-
@@ -29,9 +29,8 @@ description: >-
   It uses host networking because it has to scan your home network to find miners. It opens no
   ports; it only connects out to monitor.splashpool.us.
 releaseNotes: >-
-  On StartOS, Public Pool installed on the same server can now show up under Nodes & Pools: the
-  StartOS package tells the agent where it answers. It takes effect with the next StartOS package
-  update. Nothing changes on Umbrel, Raspberry Pi, Docker, Linux or Windows.
+  On StartOS, a Public Pool that has stopped answering no longer stays listed as running under Nodes &
+  Pools. Nothing changes on Umbrel, Raspberry Pi, Docker, Linux or Windows.
 
 developer: Splash Pool
 website: https://splashpool.us/monitor
